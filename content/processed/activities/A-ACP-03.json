@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "A-ACP-03",
+  "type": "exercise",
+  "title_fr": "Exercice progressif : lecture d'un cercle des corrélations",
+  "difficulty": 2,
+  "objectives": ["Interpréter les axes factoriels à partir des corrélations variables-axes"],
+  "sources": [{"document": "02-acp.pdf", "page_or_slide": "p. 17", "section": "Exercice 10.3", "language": "fr"}],
+  "payload": {
+    "prompt": "À partir du cercle des corrélations d'épreuves sportives (100m, saut en longueur, lancer du poids), identifie les variables bien représentées sur le plan (1,2) et donne une interprétation physique des deux premiers axes.",
+    "validation_mode": "manual_rubric",
+    "hints": [
+      "Vérifie la proximité des flèches au bord du cercle de rayon 1 (cos² proche de 1).",
+      "Observe quelles variables s'opposent ou s'alignent sur l'axe 1."
+    ]
+  }
+}

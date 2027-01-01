@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "CH-07-01",
+  "world_id": "W-07",
+  "slug": "acp-pca",
+  "title_fr": "Analyse en Composantes Principales (ACP / PCA)",
+  "title_en": "Principal Component Analysis (PCA)",
+  "order": 1,
+  "objectives": [
+    "Comprendre l'intuition géométrique et la formulation mathématique de l'ACP",
+    "Choisir le nombre d'axes et interpréter les résultats (cos², CTR, cercle des corrélations)",
+    "Implémenter l'ACP en Python avec scikit-learn sans data leakage",
+    "Diagnostiquer un effet batch/site sur un jeu de données réel de haute dimension"
+  ],
+  "lessons": ["L-07-01-01", "L-07-01-02", "L-07-01-03", "L-07-01-04"],
+  "sources": [
+    {"document": "02-acp.pdf", "page_or_slide": "p. 1-19", "language": "fr"},
+    {"document": "ML_Ch05_DimReduction.pdf", "page_or_slide": "slides 1-23", "language": "en"},
+    {"document": "TP1_Exploration_DimReduction (1).pdf", "page_or_slide": "p. 1-10", "language": "en"}
+  ]
+}

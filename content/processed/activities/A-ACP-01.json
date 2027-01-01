@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "A-ACP-01",
+  "type": "simulation",
+  "title_fr": "Simulation 2D : maximiser la variance projetée",
+  "difficulty": 1,
+  "objectives": ["Observer géométriquement l'équivalence entre variance maximale et erreur de reconstruction minimale"],
+  "sources": [{"document": "ML_Ch05_DimReduction.pdf", "page_or_slide": "slides 4-5", "language": "en"}],
+  "payload": {
+    "instructions": "Fais pivoter l'axe de projection de 0° à 180° et observe l'évolution de la variance projetée et de la somme des carrés des résidus orthogonaux.",
+    "parameters": [
+      {"name": "angle_deg", "min": 0, "max": 180, "default": 30, "step": 1}
+    ]
+  }
+}

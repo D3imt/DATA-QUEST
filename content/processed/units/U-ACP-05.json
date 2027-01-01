@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "U-ACP-05",
+  "type": "text",
+  "title_fr": "Critères de choix du nombre d'axes (k)",
+  "title_en": "Criteria for Choosing the Number of Axes (k)",
+  "objectives": ["Sélectionner le nombre d'axes principaux à retenir"],
+  "sources": [
+    {"document": "02-acp.pdf", "page_or_slide": "p. 6", "section": "4. Choix du nombre d'axes", "language": "fr"},
+    {"document": "ML_Ch05_DimReduction.pdf", "page_or_slide": "slide 9", "language": "en"}
+  ],
+  "payload": {
+    "markdown": "Trois critères classiques guident le choix de k : (1) le **seuil d'inertie cumulée** (70 à 85 % en exploration, 90 à 95 % en compression), (2) la **règle de Kaiser** en ACP normée (retenir les axes tels que \\lambda_k > 1, car leur inertie dépasse la moyenne 1), et (3) la **règle du coude** (*scree plot*) sur l'éboulis des valeurs propres."
+  }
+}

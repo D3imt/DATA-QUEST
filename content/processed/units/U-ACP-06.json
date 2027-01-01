@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "U-ACP-06",
+  "type": "formula",
+  "title_fr": "Qualité de représentation (cos²) et contribution (CTR)",
+  "title_en": "Quality of Representation (cos²) and Contribution (CTR)",
+  "objectives": ["Interpréter la position des individus sur les axes principaux"],
+  "sources": [{"document": "02-acp.pdf", "page_or_slide": "p. 7-8", "section": "5. Nuage des individus", "language": "fr"}],
+  "payload": {
+    "latex": "\\cos^2(\\theta_{ik}) = \\frac{c_{ik}^2}{d^2(x_i, g)}, \\qquad CTR_k(i) = \\frac{p_i c_{ik}^2}{\\lambda_k} = p_i f_{ik}^2",
+    "symbols": {
+      "\\cos^2(\\theta_{ik})": "Part de la distance à l'origine de l'individu i expliquée par l'axe k",
+      "CTR_k(i)": "Contribution relative de l'individu i à l'inertie de l'axe k (somme = 1)",
+      "p_i": "Poids de l'individu i (1/n en équipondération)"
+    },
+    "interpretation": "Un individu est bien représenté sur le plan (1,2) si cos²_1 + cos²_2 est proche de 1. Il contribue fortement à l'axe k si CTR_k(i) > p_i."
+  }
+}

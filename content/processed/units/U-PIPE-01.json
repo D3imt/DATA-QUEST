@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "U-PIPE-01",
+  "type": "text",
+  "title_fr": "Fuite de données (Data Leakage) et Pipeline",
+  "title_en": "Data Leakage and Pipeline",
+  "objectives": ["Éviter toute fuite d'information du jeu de test vers l'entraînement"],
+  "sources": [{"document": "ML_Ch01_Foundations.pdf", "page_or_slide": "slides 15-17", "language": "en"}],
+  "payload": {
+    "markdown": "Tout prétraitement (standardisation, PCA, sélection de variables) doit être ajusté uniquement sur le jeu d'entraînement (ou à l'intérieur de chaque pli de validation croisée) via un `Pipeline`."
+  }
+}

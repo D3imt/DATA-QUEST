@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "U-ACP-02",
+  "type": "definition",
+  "title_fr": "ACP normée vs ACP non normée",
+  "title_en": "Standardized vs Unstandardized PCA",
+  "objectives": ["Savoir quand utiliser l'ACP normée (matrice R) ou non normée (matrice S^2)"],
+  "sources": [{"document": "02-acp.pdf", "page_or_slide": "p. 4-5", "section": "3. ACP normée vs non normée", "language": "fr"}],
+  "payload": {
+    "term_fr": "ACP normée / non normée",
+    "term_en": "Standardized / Unstandardized PCA",
+    "statement": "L'ACP non normée (M = I_p) diagonalise la matrice de covariance S^2 et convient aux variables de même unité. L'ACP normée (M = D_{1/s^2}) diagonalise la matrice des corrélations R (inertie totale p) et est indispensable lorsque les variables ont des unités ou échelles différentes."
+  }
+}

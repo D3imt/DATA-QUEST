@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "U-ACP-01",
+  "type": "text",
+  "title_fr": "Intuition géométrique de l'ACP",
+  "title_en": "Geometric Intuition of PCA",
+  "objectives": ["Comprendre pourquoi réduire la dimension tout en préservant l'information"],
+  "sources": [
+    {"document": "02-acp.pdf", "page_or_slide": "p. 1", "section": "1. Introduction", "language": "fr"},
+    {"document": "ML_Ch05_DimReduction.pdf", "page_or_slide": "slides 1-4", "language": "en"}
+  ],
+  "payload": {
+    "markdown": "L'Analyse en Composantes Principales (ACP / *PCA*) cherche un sous-espace de dimension k << p sur lequel la projection orthogonale du nuage de points conserve un maximum d'inertie (variance), ce qui équivaut à minimiser l'erreur quadratique de reconstruction."
+  }
+}

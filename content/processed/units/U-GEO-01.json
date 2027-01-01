@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "U-GEO-01",
+  "type": "definition",
+  "title_fr": "Nuages de points et inertie totale",
+  "title_en": "Point Clouds and Total Inertia",
+  "objectives": ["Représenter un tableau de données comme un nuage de points et définir son inertie"],
+  "sources": [{"document": "01-fondements-geometriques.pdf", "page_or_slide": "p. 2-5", "language": "fr"}],
+  "payload": {
+    "term_fr": "Inertie totale",
+    "term_en": "Total Inertia",
+    "statement": "Pour un nuage centré muni de la métrique M et des poids D_n, l'inertie totale vaut I_g = Tr(VM)."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "U-ACP-08",
+  "type": "example",
+  "title_fr": "Exemple résolu : ACP normée sur micro-tableau 3 × 2",
+  "title_en": "Worked Example: Standardized PCA on 3 × 2 Table",
+  "objectives": ["Calculer à la main les valeurs propres, composantes et cos² sur un petit tableau"],
+  "sources": [{"document": "02-acp.pdf", "page_or_slide": "p. 16", "section": "Exercice 10.1", "language": "fr"}],
+  "payload": {
+    "problem": "Soit un tableau de 3 individus et 2 variables centrées-réduites. Calculer la matrice de corrélation R, ses valeurs propres, les composantes principales C et les cos².",
+    "solution_steps": [
+      "1. Calculer R = (1/n) X_{cr}^T X_{cr} (matrice 2x2 symétrique avec 1 sur la diagonale et r sur les hors-diagonales).",
+      "2. Résoudre det(R - \\lambda I) = 0 : on obtient \\lambda_1 = 1 + |r| et \\lambda_2 = 1 - |r|.",
+      "3. Déterminer les vecteurs propres normés v_1, v_2 et calculer C = X_{cr} V.",
+      "4. Vérifier que \\cos^2(\\theta_{i1}) + \\cos^2(\\theta_{i2}) = 1 pour chaque individu."
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "L-07-01-04",
+  "chapter_id": "CH-07-01",
+  "title_fr": "Étude de cas et mission finale : diagnostic d'effet site",
+  "title_en": "Case Study and Final Mission: Batch Effect Diagnosis",
+  "order": 4,
+  "estimated_minutes": 35,
+  "objectives": [
+    "Utiliser l'ACP pour diagnostiquer un effet site/batch sur données transcriptomiques",
+    "Rédiger une analyse critique sur les limites de l'ACP"
+  ],
+  "prerequisites": [
+    {"target_id": "L-07-01-03", "relation_type": "required", "justification": "Maîtrise du pipeline PCA"}
+  ],
+  "sequence": [
+    {"kind": "activity", "ref_id": "A-ACP-05"},
+    {"kind": "activity", "ref_id": "A-ACP-06"}
+  ]
+}

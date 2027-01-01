@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "A-ACP-02",
+  "type": "quiz",
+  "title_fr": "Quiz : ACP normée, inertie et orthogonalité",
+  "difficulty": 1,
+  "objectives": ["Vérifier la compréhension des fondements de l'ACP"],
+  "sources": [{"document": "02-acp.pdf", "page_or_slide": "p. 15", "section": "9. Quiz", "language": "fr"}],
+  "payload": {
+    "questions": [
+      {
+        "prompt": "Quelle matrice diagonalise-t-on en ACP normée ?",
+        "options": [
+          "La matrice de variance-covariance S^2",
+          "La matrice des corrélations R",
+          "La matrice identité I_p"
+        ],
+        "correct_indices": [1],
+        "explanation": "En ACP normée (M = D_{1/s^2}), on diagonalise la matrice des corrélations R dont la trace vaut p."
+      },
+      {
+        "prompt": "Que vaut la variance de la k-ième composante principale c_k ?",
+        "options": [
+          "1",
+          "La k-ième valeur propre \\lambda_k",
+          "0"
+        ],
+        "correct_indices": [1],
+        "explanation": "Var(c_k) = \\lambda_k, tandis que les facteurs principaux f_k = c_k / \\sqrt{\\lambda_k} sont de variance 1."
+      }
+    ]
+  }
+}

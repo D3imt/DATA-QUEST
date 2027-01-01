@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "U-ACP-03",
+  "type": "formula",
+  "title_fr": "Équation aux valeurs propres, composantes et facteurs",
+  "title_en": "Eigenvalue Equation, Principal Components and Factors",
+  "objectives": ["Maîtriser les relations matricielles de l'ACP"],
+  "sources": [{"document": "02-acp.pdf", "page_or_slide": "p. 2-6", "section": "2. Formulation mathématique", "language": "fr"}],
+  "payload": {
+    "latex": "S^2 M V = V \\Lambda, \\quad V^T M V = I_p, \\quad C = X_c M V, \\quad F = C \\Lambda^{-1/2}",
+    "symbols": {
+      "S^2": "Matrice de variance-covariance",
+      "M": "Métrique sur R^p (I_p ou D_{1/s^2})",
+      "V": "Matrice des vecteurs propres M-orthonormés",
+      "\\Lambda": "Matrice diagonale des valeurs propres (inerties)",
+      "C": "Composantes principales (variance = \\lambda_k)",
+      "F": "Facteurs principaux normés (F^T D F = I_p)"
+    },
+    "interpretation": "Chaque colonne de C est une combinaison linéaire des variables centrées d'inertie maximale et non corrélée avec les précédentes."
+  }
+}

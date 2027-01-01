@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "L-07-01-02",
+  "chapter_id": "CH-07-01",
+  "title_fr": "Choisir le nombre d'axes et interpréter les résultats",
+  "title_en": "Choosing the Number of Axes and Interpreting Results",
+  "order": 2,
+  "estimated_minutes": 25,
+  "objectives": [
+    "Appliquer les critères de sélection du nombre d'axes (Kaiser, coude, inertie cumulée)",
+    "Calculer et interpréter cos² et CTR",
+    "Lire un cercle des corrélations"
+  ],
+  "prerequisites": [
+    {"target_id": "L-07-01-01", "relation_type": "required", "justification": "Formulation de l'ACP"}
+  ],
+  "sequence": [
+    {"kind": "unit", "ref_id": "U-ACP-05"},
+    {"kind": "unit", "ref_id": "U-ACP-06"},
+    {"kind": "unit", "ref_id": "U-ACP-07"},
+    {"kind": "unit", "ref_id": "U-ACP-08"},
+    {"kind": "activity", "ref_id": "A-ACP-03"}
+  ]
+}

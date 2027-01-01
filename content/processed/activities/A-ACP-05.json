@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "A-ACP-05",
+  "type": "case_study",
+  "title_fr": "Étude de cas : exploration transcriptomique (TP1)",
+  "difficulty": 3,
+  "objectives": ["Explorer un jeu de données p >> n et préparer l'analyse PCA"],
+  "sources": [{"document": "TP1_Exploration_DimReduction (1).pdf", "page_or_slide": "p. 1-5", "language": "en"}],
+  "payload": {
+    "context": "Exercice pédagogique d'analyse de données sur des profils transcriptomiques simulés (n ~ 500, p ~ 47 000 gènes, simulateur src/simulate.py). Ne constitue pas un outil médical de diagnostic validé.",
+    "dataset_ref": "simulate_tb_transcriptome.csv",
+    "tasks": [
+      "Vérifier les dimensions et la distribution des variables.",
+      "Standardiser les données d'entraînement et projeter sur les 2 premières composantes principales."
+    ]
+  }
+}

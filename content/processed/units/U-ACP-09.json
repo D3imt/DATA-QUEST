@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "U-ACP-09",
+  "type": "code",
+  "title_fr": "Implémentation Python avec scikit-learn et convention n vs n-1",
+  "title_en": "Python Implementation with scikit-learn and n vs n-1 Convention",
+  "objectives": ["Relier PCA() de scikit-learn aux formules du cours"],
+  "sources": [
+    {"document": "02-acp.pdf", "page_or_slide": "p. 12-14", "section": "8. Python sur wholesale_customers.csv", "language": "fr"},
+    {"document": "ML_Ch05_DimReduction.pdf", "page_or_slide": "slides 20-22", "language": "en"}
+  ],
+  "payload": {
+    "language": "python",
+    "source_code": "from sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.decomposition import PCA\n\n# StandardScaler divise par l'écart-type (ddof=0), PCA() centre et diagonalise\n# Note : scikit-learn utilise n-1 pour la variance (explained_variance_),\n# tandis que la théorie du cours divise par n.\npipe = make_pipeline(StandardScaler(), PCA(n_components=2))\nC = pipe.fit_transform(X)\npca = pipe.named_steps['pca']\nprint('Inertie expliquée (%) :', pca.explained_variance_ratio_)",
+    "expected_output": "Inertie expliquée (%) : [0.4408... 0.2837...]"
+  }
+}

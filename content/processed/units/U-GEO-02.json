@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "U-GEO-02",
+  "type": "definition",
+  "title_fr": "Métriques euclidienne et standardisée",
+  "title_en": "Euclidean and Standardized Metrics",
+  "objectives": ["Distinguer la métrique identité I_p et la métrique standardisée D_{1/s^2}"],
+  "sources": [{"document": "01-fondements-geometriques.pdf", "page_or_slide": "p. 3-4", "language": "fr"}],
+  "payload": {
+    "term_fr": "Métrique de pondération des variables",
+    "statement": "La métrique M = I_p conserve les unités d'origine, tandis que M = D_{1/s^2} donne le même poids à chaque variable."
+  }
+}

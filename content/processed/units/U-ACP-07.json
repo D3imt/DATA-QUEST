@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "U-ACP-07",
+  "type": "visualization",
+  "title_fr": "Scree plot et cercle des corrélations (wholesale_customers.csv)",
+  "title_en": "Scree Plot and Correlation Circle",
+  "objectives": ["Lire un éboulis des valeurs propres et un cercle des corrélations"],
+  "sources": [{"document": "02-acp.pdf", "page_or_slide": "p. 12-14", "section": "7-8. Cercle des corrélations & Python", "language": "fr"}],
+  "payload": {
+    "chart_type": "scree_and_correlation_circle",
+    "caption": "ACP normée sur wholesale_customers.csv (n=440, p=6) : éboulis des valeurs propres et projection des variables dans le cercle de rayon 1 (r(x_j, c_k) = g_{jk}).",
+    "dataset_ref": "wholesale_customers.csv"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "A-ACP-04",
+  "type": "exercise",
+  "title_fr": "Détection et correction du Data Leakage avec PCA",
+  "difficulty": 2,
+  "objectives": ["Corriger un pipeline PCA présentant une fuite de données"],
+  "sources": [{"document": "ML_Ch05_DimReduction.pdf", "page_or_slide": "slides 20-22", "language": "en"}],
+  "payload": {
+    "prompt": "Le script fourni applique StandardScaler() et PCA() sur l'ensemble du dataset X avant train_test_split(). Identifie la fuite de données et réécris le code avec make_pipeline(StandardScaler(), PCA(), LogisticRegression()).",
+    "validation_mode": "python_tests",
+    "hints": [
+      "Sépare d'abord X_train, X_test avec train_test_split.",
+      "Place StandardScaler et PCA à l'intérieur du Pipeline."
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "L-07-01-03",
+  "chapter_id": "CH-07-01",
+  "title_fr": "Implémenter l'ACP avec Python et l'intégrer dans un Pipeline",
+  "title_en": "Implementing PCA in Python and Pipeline Integration",
+  "order": 3,
+  "estimated_minutes": 20,
+  "objectives": [
+    "Relier les attributs scikit-learn aux formules théoriques (n vs n-1)",
+    "Intégrer PCA dans un Pipeline sans data leakage"
+  ],
+  "prerequisites": [
+    {"target_id": "L-07-01-02", "relation_type": "required", "justification": "Interprétation des axes"},
+    {"target_id": "U-PIPE-01", "relation_type": "transversal", "justification": "Règle anti-fuite de données"}
+  ],
+  "sequence": [
+    {"kind": "unit", "ref_id": "U-ACP-09"},
+    {"kind": "activity", "ref_id": "A-ACP-04"}
+  ]
+}

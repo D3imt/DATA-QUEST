@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "W-07",
+  "slug": "unsupervised-learning",
+  "title_fr": "Apprentissage non supervisé",
+  "title_en": "Unsupervised Learning",
+  "order": 7,
+  "coverage_status": "documented",
+  "description_fr": "Découverte de structures latentes, réduction de dimension et partitionnement sans étiquettes.",
+  "chapters": ["CH-07-01"]
+}

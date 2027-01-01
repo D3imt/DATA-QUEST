@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "L-07-01-01",
+  "chapter_id": "CH-07-01",
+  "title_fr": "Comprendre l'ACP : intuition géométrique et formulation mathématique",
+  "title_en": "Understanding PCA: Geometric Intuition and Mathematical Formulation",
+  "order": 1,
+  "estimated_minutes": 25,
+  "objectives": [
+    "Comprendre la projection orthogonale maximisant la variance",
+    "Distinguer ACP normée et ACP non normée",
+    "Suivre la démonstration par multiplicateurs de Lagrange"
+  ],
+  "prerequisites": [
+    {"target_id": "U-GEO-01", "relation_type": "required", "justification": "Nuages de points et inertie totale"},
+    {"target_id": "U-GEO-02", "relation_type": "required", "justification": "Métriques euclidienne et standardisée"}
+  ],
+  "sequence": [
+    {"kind": "unit", "ref_id": "U-ACP-01"},
+    {"kind": "activity", "ref_id": "A-ACP-01"},
+    {"kind": "unit", "ref_id": "U-ACP-02"},
+    {"kind": "unit", "ref_id": "U-ACP-03"},
+    {"kind": "unit", "ref_id": "U-ACP-04"},
+    {"kind": "activity", "ref_id": "A-ACP-02"}
+  ]
+}

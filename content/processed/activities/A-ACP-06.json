@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.1.0",
+  "content_version": "1.0.0",
+  "id": "A-ACP-06",
+  "type": "mission",
+  "title_fr": "Mission finale : diagnostiquer l'effet site sur PC1",
+  "difficulty": 3,
+  "objectives": ["Démontrer qu'une forte variance en ACP ne garantit pas la séparabilité des classes"],
+  "sources": [{"document": "TP1_Exploration_DimReduction (1).pdf", "page_or_slide": "p. 5-8", "language": "en"}],
+  "payload": {
+    "brief": "Dans cet exercice pédagogique (simulateur src/simulate.py), calcule la corrélation de PC1 avec le site d'étude (|r| = 0.995) et avec le statut diagnostique (|r| = 0.008). Compare ensuite 10 composantes PCA vs 10 gènes (SelectKBest) et rédige une note critique sur les limites de l'ACP non supervisée.",
+    "dataset_ref": "simulate_tb_transcriptome.csv",
+    "evaluation_criteria": [
+      "Mettre en évidence la capture de l'effet batch/site par PC1",
+      "Comparer équitablement 10 composantes PCA vs 10 gènes sans data leakage",
+      "Expliquer pourquoi variance maximale != séparabilité de classes"
+    ]
+  }
+}
