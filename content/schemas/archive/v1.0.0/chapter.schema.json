@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data-quest.local/schemas/chapter.schema.json",
+  "title": "Chapter",
+  "description": "Chapitre thématique appartenant à un monde de DATA QUEST.",
+  "type": "object",
+  "required": ["schema_version", "id", "world_id", "slug", "title_fr", "order", "objectives", "lessons"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "id": { "type": "string", "pattern": "^CH-[0-9]{2}-[0-9]{2}$" },
+    "world_id": { "type": "string", "pattern": "^W-[0-9]{2}$" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "title_fr": { "type": "string", "minLength": 1 },
+    "title_en": { "type": "string" },
+    "order": { "type": "integer", "minimum": 1 },
+    "objectives": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "lessons": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "pattern": "^L-[0-9]{2}-[0-9]{2}-[0-9]{2}$" },
+      "uniqueItems": true
+    },
+    "sources": {
+      "type": "array",
+      "items": { "$ref": "source.schema.json" }
+    }
+  },
+  "additionalProperties": true
+}

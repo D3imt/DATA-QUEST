@@ -1,0 +1,45 @@
+# Livrable 5 — Architecture pédagogique de DATA QUEST
+
+Hiérarchie proposée : **Monde → Chapitre → Leçon → Unité pédagogique → Activité**.
+Cette structure est conçue pour alimenter ultérieurement le dossier `content/processed/` (format JSON/Markdown).
+
+## Monde 1 — Fondements Géométriques & Exploration (AD + ML Ch01–02)
+- **Chapitre 1 : Géométrie des données** (`01-fondements-geometriques.pdf`, `ML_Ch02_EDA.pdf`)
+  - *Leçon 1.1* : Nuages de points, métriques et inertie (`[Explication]`, `[Formule]`, `[Quiz]`)
+  - *Leçon 1.2* : Dualité, projections et théorème de Pythagore (`[Démonstration]`, `[Exercice calcul]`)
+  - *Leçon 1.3* : Malédiction de la dimension et distance de Mahalanobis (`[Simulation]`, `[Code Python]`)
+- **Chapitre 2 : EDA & Hygiène du Pipeline ML** (`ML_Ch01_Foundations.pdf`, `ML_Ch02_EDA.pdf`)
+  - *Leçon 2.1* : Statistiques univariées, bivariées et Quartet d'Anscombe (`[Visualisation]`, `[Labo]`)
+  - *Leçon 2.2* : Train/Val/Test, compromis biais-variance et Data Leakage (`[Explication]`, `[Défi débogage]`)
+
+## Monde 2 — Réduction de Dimension & Text Mining (AD 02–03 + ML Ch05)
+- **Chapitre 1 : Analyse en Composantes Principales (ACP)** (`02-acp.pdf`, `ML_Ch05_DimReduction.pdf`)
+  - *Leçon 1.1* : Formulation, Lagrangien et choix des axes (`[Formule]`, `[Quiz]`)
+  - *Leçon 1.2* : Interprétation ($\cos^2$, $CTR$, cercle des corrélations) (`[Visualisation]`, `[Exercice]`)
+  - *Leçon 1.3* : ACP dans un pipeline prédictif (`[Code Python]`, `[TP1 : Tuberculose]`)
+- **Chapitre 2 : SVD, LSA & Embeddings non-linéaires** (`03-svd-text-mining-lsa.pdf`, `ML_Ch05_DimReduction.pdf`)
+  - *Leçon 2.1* : SVD et théorème d'Eckart-Young (`[Théorème]`, `[Exercice matriciel]`)
+  - *Leçon 2.2* : TF-IDF, similarité cosinus et LSA / Folding-In (`[Exemple résolu]`, `[Code Python]`)
+  - *Leçon 2.3* : Kernel PCA et pièges de t-SNE (`[Simulation]`, `[Quiz]`)
+
+## Monde 3 — Clustering & Apprentissage Non Supervisé (AD 05 + ML Ch06)
+- **Chapitre 1 : Partitionnement par K-means** (`05-kmeans.pdf`, `ML_Ch06_Clustering.pdf`)
+  - *Leçon 1.1* : Huygens, algorithme de Lloyd et K-means++ (`[Algorithme]`, `[Simulation]`)
+  - *Leçon 1.2* : Choix de $K$ (Coude, Silhouette, Calinski-Harabasz) (`[Labo]`, `[Exercice]`)
+- **Chapitre 2 : Méthodes avancées & Validation** (`ML_Ch06_Clustering.pdf`)
+  - *Leçon 2.1* : GMM/EM, CAH (Ward) et DBSCAN (`[Explication]`, `[Visualisation]`)
+  - *Leçon 2.2* : Validation externe (ARI/AMI) vs interne (`[TP4 : Malaria Cell Atlas]`)
+
+## Monde 4 — Régression & Apprentissage Supervisé (ML Ch03–04 + AD poly/poly-1/poly-2)
+- **Chapitre 1 : Régression & Régularisation** (`ML_Ch03_Regression.pdf`)
+  - *Leçon 1.1* : Moindres carrés (OLS), géométrie et diagnostic des résidus (`[Formule]`, `[Labo]`)
+  - *Leçon 1.2* : Descente de gradient (Batch, SGD) (`[Algorithme]`, `[Code Python]`)
+  - *Leçon 1.3* : Ridge ($L_2$) vs Lasso ($L_1$) (`[Visualisation]`, `[TP2 : QSAR]`)
+- **Chapitre 2 : Décision Bayésienne & Analyse Discriminante** (`poly-1`, `poly-2`, `poly`, `tp`)
+  - *Leçon 2.1* : Risque, coûts asymétriques et classifieur de Bayes (`[Théorème]`, `[TD-1]`)
+  - *Leçon 2.2* : AFD, critère de Fisher et tests de Wilks/Bartlett (`[Démonstration]`, `[TP AFD]`)
+  - *Leçon 2.3* : LDA, QDA et régularisation RDA de Friedman (`[Formule]`, `[TD-2]`)
+- **Chapitre 3 : Classification avancée & Évaluation** (`ML_Ch04_Classification.pdf`)
+  - *Leçon 3.1* : Régression logistique, Naive Bayes et $k$-NN (`[Explication]`, `[Quiz]`)
+  - *Leçon 3.2* : Arbres, Random Forest, Boosting et SVM (`[Algorithme]`, `[Labo]`)
+  - *Leçon 3.3* : Évaluation en classes déséquilibrées (ROC-AUC vs PR-AUC) (`[TP3 : TB Resistance]`)

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data-quest.local/schemas/source.schema.json",
+  "title": "SourceReference",
+  "description": "Référence documentaire vers un support pédagogique original de DATA QUEST.",
+  "type": "object",
+  "required": ["document", "language"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "document": { "type": "string", "minLength": 1 },
+    "page_or_slide": { "type": "string", "minLength": 1 },
+    "section": { "type": "string" },
+    "authors": { "type": "array", "items": { "type": "string" } },
+    "language": { "type": "string", "enum": ["fr", "en"] },
+    "extensions": { "type": "object" }
+  },
+  "additionalProperties": false
+}

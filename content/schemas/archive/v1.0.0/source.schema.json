@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data-quest.local/schemas/source.schema.json",
+  "title": "SourceReference",
+  "description": "Référence documentaire vers un support pédagogique original de DATA QUEST.",
+  "type": "object",
+  "required": ["document", "language"],
+  "properties": {
+    "document": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Nom du fichier source (ex: 02-acp.pdf)."
+    },
+    "page_or_slide": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Page, plage de pages ou numéro de slide (ex: p. 2-4, slide 12)."
+    },
+    "section": {
+      "type": "string",
+      "description": "Section ou exercice dans le document source."
+    },
+    "authors": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "language": {
+      "type": "string",
+      "enum": ["fr", "en"]
+    }
+  },
+  "additionalProperties": true
+}
